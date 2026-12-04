@@ -3,7 +3,7 @@ package middleware
 import (
 	"context"
 	"encoding/json"
-	tele "github.com/jxo-me/gfbot"
+	tele "github.com/mkrss/gfbot"
 )
 
 // Logger returns a middleware that logs incoming updates.

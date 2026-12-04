@@ -4,7 +4,7 @@ import (
 	"errors"
 	"fmt"
 
-	tele "github.com/jxo-me/gfbot"
+	tele "github.com/mkrss/gfbot"
 )
 
 const (

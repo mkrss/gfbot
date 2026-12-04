@@ -4,7 +4,7 @@ import (
 	"strconv"
 	"time"
 
-	tele "github.com/jxo-me/gfbot"
+	tele "github.com/mkrss/gfbot"
 	"github.com/spf13/viper"
 )
 

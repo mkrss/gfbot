@@ -11,7 +11,7 @@ import (
 	"text/template"
 
 	"github.com/goccy/go-yaml"
-	tele "github.com/jxo-me/gfbot"
+	tele "github.com/mkrss/gfbot"
 )
 
 type (

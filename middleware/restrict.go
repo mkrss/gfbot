@@ -1,6 +1,6 @@
 package middleware
 
-import tele "github.com/jxo-me/gfbot"
+import tele "github.com/mkrss/gfbot"
 
 // RestrictConfig defines config for Restrict middleware.
 type RestrictConfig struct {

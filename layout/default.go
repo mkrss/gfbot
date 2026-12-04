@@ -1,7 +1,7 @@
 package layout
 
 import (
-	tele "github.com/jxo-me/gfbot"
+	tele "github.com/mkrss/gfbot"
 )
 
 // DefaultLayout is a simplified layout instance with pre-defined locale by default.

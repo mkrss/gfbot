@@ -6,7 +6,7 @@
 //
 //	import (
 //		"time"
-//		tele "github.com/jxo-me/gfbot"
+//		tele "github.com/mkrss/gfbot"
 //	)
 //
 //	func main() {

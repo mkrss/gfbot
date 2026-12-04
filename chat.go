@@ -10,14 +10,14 @@ import (
 type User struct {
 	ID int64 `json:"id"`
 
-	FirstName    string `json:"first_name"`
-	LastName     string `json:"last_name,omitempty"`
+	FirstName         string   `json:"first_name"`
+	LastName          string   `json:"last_name,omitempty"`
 	IsForum           bool     `json:"is_forum"`
-	Username     string `json:"username,omitempty"`
-	LanguageCode string `json:"language_code,omitempty"`
-	IsBot        bool   `json:"is_bot,omitempty"`
-	IsPremium    bool   `json:"is_premium,omitempty"`
-	AddedToMenu  bool   `json:"added_to_attachment_menu,omitempty"`
+	Username          string   `json:"username,omitempty"`
+	LanguageCode      string   `json:"language_code,omitempty"`
+	IsBot             bool     `json:"is_bot,omitempty"`
+	IsPremium         bool     `json:"is_premium,omitempty"`
+	AddedToMenu       bool     `json:"added_to_attachment_menu,omitempty"`
 	Usernames         []string `json:"active_usernames"`
 	CustomEmojiStatus string   `json:"emoji_status_custom_emoji_id"`
 

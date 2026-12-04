@@ -1,4 +1,4 @@
-module github.com/jxo-me/gfbot
+module github.com/mkrss/gfbot
 
 go 1.26.0
 

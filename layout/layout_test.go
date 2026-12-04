@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	tele "github.com/jxo-me/gfbot"
+	tele "github.com/mkrss/gfbot"
 	"github.com/stretchr/testify/assert"
 )
 

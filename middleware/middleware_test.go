@@ -6,7 +6,7 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	tele "github.com/jxo-me/gfbot"
+	tele "github.com/mkrss/gfbot"
 )
 
 var b, _ = tele.NewBot(tele.Settings{Offline: true})

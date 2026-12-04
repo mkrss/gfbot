@@ -1,7 +1,7 @@
 package react
 
 import (
-	tele "github.com/jxo-me/gfbot"
+	tele "github.com/mkrss/gfbot"
 )
 
 type Reaction = tele.Reaction

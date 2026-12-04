@@ -1,7 +1,7 @@
 package handlers
 
 import (
-	tele "github.com/jxo-me/gfbot"
+	tele "github.com/mkrss/gfbot"
 )
 
 // wrappedExitHandler ensures that exit handlers return conversation ends by default.

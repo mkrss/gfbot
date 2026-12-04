@@ -3,7 +3,7 @@ package middleware
 import (
 	"errors"
 
-	tele "github.com/jxo-me/gfbot"
+	tele "github.com/mkrss/gfbot"
 )
 
 // AutoRespond returns a middleware that automatically responds
